@@ -1,0 +1,15 @@
+# IDE
+.vscode/
+
+# python
+__pycache__
+
+# agents
+.dsh-meow
+
+# 备份
+*.bak
+
+# 本地草稿（PR 描述、issue 草稿，不入库）
+.pr-description.md
+.issue-*.md
