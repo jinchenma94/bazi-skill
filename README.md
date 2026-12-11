@@ -79,7 +79,7 @@ bazi-skill/
 我是金尘马，AI 内容创作者、企业 AI 实战讲师，也是[尘AI派](https://chenaipai.com)社群的主理人。
 
 - X：[@jinchenma_ai](https://x.com/jinchenma_ai)
-- 抖音：[金尘马](https://v.douyin.com/n51hDk8pmGs)（抖音号 78151715599）
-- 小红书：[金尘马](https://xhslink.com/m/8KZ5NO7DW29)（小红书号 5908880646）
+- 抖音：[金尘马](https://v.douyin.com/n51hDk8pmGs)
+- 小红书：[金尘马](https://xhslink.com/m/8KZ5NO7DW29)
 - B 站：[金尘马](https://space.bilibili.com/3690985529805565)
 - 微信公众号、微信视频号：在微信对应入口搜索「金尘马」。
