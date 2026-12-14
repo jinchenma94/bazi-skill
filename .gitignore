@@ -2,13 +2,16 @@
 .vscode/
 
 # python
-__pycache__
+__pycache__/
+.uvcache/
 
 # agents
-.dsh-meow
+.dsh-meow/
+.workbuddy/
 
 # 备份
 *.bak
+.acl-recovery/
 
 # 本地草稿（PR 描述、issue 草稿，不入库）
 .pr-description.md
