@@ -57,17 +57,35 @@ python3 scripts/pai_pan.py --solar 1990-05-15 --shichen 午 --sex 男
 
 ```
 bazi-skill/
-├── SKILL.md                        # Skill 入口
+├── SKILL.md                        # Skill 入口（约 2400 字符，只放触发条件与工作流）
 ├── scripts/
 │   ├── pai_pan.py                  #   四柱/大运排盘（标准库，无 pip 依赖）
-│   └── test_pai_pan.py             #   排盘回归测试
-├── references/                     # 参考文件
+│   ├── test_pai_pan.py             #   排盘回归测试
+│   └── validate_skill.py           #   SKILL.md 格式自检（--check）
+├── references/
+│   ├── intake-flow.md              #   信息收集话术、选项与汇总模板
+│   ├── analysis-framework.md       #   七步分析框架与历史事件校准
+│   ├── edge-cases.md               #   边界情况兜底
 │   ├── wuxing-tables.md            #   五行、天干地支、十神参考表
 │   ├── shichen-table.md            #   时辰对照表、日上起时法
 │   ├── dayun-rules.md              #   大运顺逆排规则、起运年龄计算
+│   ├── shensha-table.md            #   神煞吉凶、查法与口诀
 │   └── classical-texts.md          #   九本经典典籍核心规则摘要
+├── vendor/lunar_python/            #   内嵌 6tail/lunar-python（MIT），无需 pip
 ├── LICENSE
 └── README.md
+```
+
+SKILL.md 只保留「何时用 + 工作流 + 参数速查 + 结果处理铁律」，话术与分析框架放到
+`references/` 按需读取，避免每次触发都把全量规则塞进上下文。
+
+## 自查
+
+改完 SKILL.md 或 references 后，用下面的命令检查格式（frontmatter、命名、
+必备小节、被引用文件是否存在）：
+
+```bash
+python3 scripts/validate_skill.py --check
 ```
 
 ## 免责声明
